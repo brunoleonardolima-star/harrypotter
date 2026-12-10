@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Hogwarts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚯ Guia de Hogwarts</h1>
+        <p>Conheça os personagens de Harry Potter!</p>
+    </header>
+
+    <main>
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Pesquisar personagem..."
+            >
+
+            <select id="house">
+                <option value="">Todas as casas</option>
+                <option value="Gryffindor">Grifinória</option>
+                <option value="Slytherin">Sonserina</option>
+                <option value="Hufflepuff">Lufa-Lufa</option>
+                <option value="Ravenclaw">Corvinal</option>
+            </select>
+
+        </div>
+
+        <p id="status">Carregando personagens...</p>
+
+        <section id="characters" class="grid"></section>
+    </main>
+
+    <footer>
+        Dados da
+        <a href="https://hp-api.onrender.com/">
+            HP-API
+        </a>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
